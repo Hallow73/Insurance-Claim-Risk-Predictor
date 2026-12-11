@@ -76,4 +76,4 @@ if st.button("Predict Claim Risk!", type = "primary"):
     else:
         st.success("✅ This policy is flagged as LOWER risk of a claim.")
 
-    st.progress(min(max(proba, 0.0), 1.0))
+    st.progress(float(min(max(proba, 0.0), 1.0)))
